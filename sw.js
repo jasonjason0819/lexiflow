@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lexiflow-mochi-v3100';
+const CACHE_NAME = 'lexiflow-mochi-v910-science';
 const ASSETS = [
   './',
   './index.html',

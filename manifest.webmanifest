@@ -1,0 +1,24 @@
+{
+  "name": "LexiFlow 麻糬單字 App",
+  "short_name": "麻糬單字",
+  "description": "麻糬貓頭鷹陪你背單字 — A1–C2 SM-2 智慧單字學習、6 種測驗遊戲與離線複習 App",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fff9f5",
+  "theme_color": "#ff7aa2",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
